@@ -1,5 +1,5 @@
 Source: kde-plasma-layout-templates
-Section: universe/x11
+Section: universe/kde
 Priority: optional
 Maintainer: Develop Team <develop@home.heaven>
 Build-Depends:
