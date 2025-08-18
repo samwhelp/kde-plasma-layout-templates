@@ -1,0 +1,18 @@
+Source: kde-plasma-layout-templates
+Section: universe/x11
+Priority: optional
+Maintainer: Develop Team <develop@home.heaven>
+Build-Depends:
+ debhelper (>= 10),
+ make
+Standards-Version: 4.7.2
+Homepage: https://samwhelp.github.io/kde-plasma-layout-templates/
+Vcs-Browser: https://github.com/samwhelp/kde-plasma-layout-templates
+Vcs-Git: https://github.com/samwhelp/kde-plasma-layout-templates.git
+
+Package: kde-plasma-layout-templates
+Architecture: all
+Depends:
+ ${misc:Depends}
+Description: Kde Plasma / layout-templates
+ This is a kde plasma layout-templates collection created by samwhelp.
